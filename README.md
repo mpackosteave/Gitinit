@@ -1,0 +1,2 @@
+# Gitinit
+initial git command
